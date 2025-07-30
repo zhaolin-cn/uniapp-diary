@@ -1,0 +1,151 @@
+@charset "UTF-8";
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.headBox.data-v-675bd0a4 {
+  padding-top: 128rpx;
+  background-size: cover;
+  overflow: hidden;
+}
+.headBox .avatar.data-v-675bd0a4 {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #fff;
+}
+.headBox .nickName .btn.data-v-675bd0a4 {
+  font-size: 22rpx;
+  font-weight: normal;
+  color: #666;
+  background: #fff;
+  border-radius: 5rpx;
+  height: 45rpx;
+  line-height: 45rpx;
+  padding: 0 10rpx;
+  position: relative;
+}
+.headBox .nickName .btn .itemButton.data-v-675bd0a4 {
+  border-radius: 0;
+  text-align: left;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.headBox .nickName .name.data-v-675bd0a4 {
+  color: #fff;
+  font-weight: bold;
+  font-size: 40rpx;
+}
+.headBox .nickName .placardLv.data-v-675bd0a4 {
+  margin-top: -14rpx;
+}
+.headBox .nickName .placardLv image.data-v-675bd0a4 {
+  height: 40rpx;
+}
+.headBox .detail.data-v-675bd0a4 {
+  color: #fff;
+  font-size: 24rpx;
+  padding-top: 6rpx;
+}
+.main-content .content-box.data-v-675bd0a4 {
+  padding: 0 24rpx;
+}
+.main-content .content-box .content.data-v-675bd0a4 {
+  padding: 16rpx;
+}
+.main-content .content-box .content .title.data-v-675bd0a4 {
+  font-size: 26rpx;
+  color: #262626;
+}
+.main-content .content-box .content .money.data-v-675bd0a4 {
+  color: #606266;
+  margin-top: 8rpx;
+  font-size: 20rpx;
+  margin: 14rpx 0;
+}
+.main-content .content-box .content .label.data-v-675bd0a4 {
+  background-color: #262626;
+  color: #fff;
+  font-size: 20rpx;
+  padding: 6rpx 8rpx;
+  margin: 8rpx 8rpx 0 0;
+  border-radius: 4rpx;
+}
+.main-content .content-box .content .shop-name.data-v-675bd0a4 {
+  font-size: 20rpx;
+  color: #7A7E83;
+  margin-top: 10rpx;
+}
+.itemBox_.data-v-675bd0a4 {
+  background: #fff;
+}
+.itemBox.data-v-675bd0a4 {
+  padding: 0 24rpx;
+  overflow: hidden;
+}
+.itemBox .titleBox.data-v-675bd0a4 {
+  padding: 32rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+.itemBox .titleBox .title.data-v-675bd0a4 {
+  font-size: 28rpx;
+}
+.itemBox .titleBox .word.data-v-675bd0a4 {
+  font-size: 24rpx;
+  color: #999;
+}
+.itemBox .grid-text.data-v-675bd0a4 {
+  font-size: 24rpx;
+  color: #fff;
+  padding-top: 10rpx;
+}
+.text.data-v-675bd0a4 {
+  display: inline-block;
+  border: 2rpx solid #E968A8;
+  color: #E968A8;
+  padding: 2rpx 6rpx;
+  margin-top: 8rpx;
+}
+.gz-content .gray.data-v-675bd0a4 {
+  width: 120rpx;
+  height: 40rpx;
+  text-align: center;
+  line-height: 40rpx;
+  display: inline-block;
+  background: #e5e5e5;
+  color: #999999;
+}
+.gz-content .black.data-v-675bd0a4 {
+  width: 120rpx;
+  height: 40rpx;
+  text-align: center;
+  line-height: 40rpx;
+  display: inline-block;
+  background: #262626;
+  color: #fff;
+}

@@ -1,0 +1,14 @@
+{
+  "navigationBarTitleText": "uni-app",
+  "navigationStyle": "custom",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "u-notice-bar": "/node-modules/uview-ui/components/u-notice-bar/u-notice-bar",
+    "u-swiper": "/node-modules/uview-ui/components/u-swiper/u-swiper",
+    "u-button": "/node-modules/uview-ui/components/u-button/u-button",
+    "f-navbar": "/components/module/f-navbar/f-navbar",
+    "sy-swiper": "/components/module/sy-swiper/sy-swiper",
+    "modal": "/components/module/modal/modal",
+    "attention": "/components/module/attention/attention"
+  }
+}

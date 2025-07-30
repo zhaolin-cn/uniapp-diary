@@ -1,0 +1,1 @@
+<view style="{{'-webkit-filter:'+(GrayColor)+';'}}"><f-navbar vue-id="7e1cb2f8-1" title="浏览历史" fontColor="#262626" bgColor="#ffffff" bind:__l="__l"></f-navbar><view class="p30"><u-empty vue-id="7e1cb2f8-2" text="暂无记录" marginTop="50%" mode="history" icon="http://cdn.uviewui.com/uview/empty/history.png" bind:__l="__l"></u-empty></view></view>

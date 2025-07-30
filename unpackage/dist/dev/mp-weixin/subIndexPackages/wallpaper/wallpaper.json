@@ -1,0 +1,16 @@
+{
+  "navigationBarTitleText": "",
+  "enablePullDownRefresh": true,
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-swiper": "/node-modules/uview-ui/components/u-swiper/u-swiper",
+    "u-notice-bar": "/node-modules/uview-ui/components/u-notice-bar/u-notice-bar",
+    "u-sticky": "/node-modules/uview-ui/components/u-sticky/u-sticky",
+    "u-tabs": "/node-modules/uview-ui/components/u-tabs/u-tabs",
+    "u-button": "/node-modules/uview-ui/components/u-button/u-button",
+    "f-navbar": "/components/module/f-navbar/f-navbar",
+    "custom-waterfalls-flow": "/components/module/custom-waterfalls-flow/custom-waterfalls-flow",
+    "uni-load-more": "/components/module/uni-load-more/uni-load-more",
+    "modal": "/components/module/modal/modal"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "浏览历史",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-empty": "/node-modules/uview-ui/components/u-empty/u-empty",
+    "f-navbar": "/components/module/f-navbar/f-navbar"
+  }
+}

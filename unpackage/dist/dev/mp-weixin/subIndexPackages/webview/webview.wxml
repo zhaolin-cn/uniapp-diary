@@ -1,0 +1,1 @@
+<view style="{{'-webkit-filter:'+(GrayColor)+';'}}"><web-view src="{{href_url}}"></web-view></view>

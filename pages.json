@@ -1,0 +1,373 @@
+{
+	"easycom": {
+		"^u-(.*)": "uview-ui/components/u-$1/u-$1.vue"
+	},
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "uni-app",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/mine/mine",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"enablePullDownRefresh": true,
+				"navigationStyle": "custom"
+			}
+
+		},
+		{
+			"path": "pages/classify/classify",
+			"style": {
+				"navigationBarTitleText": "全部分类",
+				"enablePullDownRefresh": true,
+				"disableScroll": true,
+				"navigationStyle": "custom"
+			}
+
+		},
+		// {
+		// 	"path": "pages/blog/blog",
+		// 	"style": {
+		// 		"navigationBarTitleText": "博客",
+		// 		"enablePullDownRefresh": true,
+		// 		"navigationStyle": "custom"
+		// 	}
+
+		// },
+		{
+			"path": "pages/message/message",
+			"style": {
+				"navigationBarTitleText": "消息",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}
+	],
+	"subPackages": [{
+			"root": "subIndexPackages",
+			"pages": [{
+					"path": "blog/blog",
+					"style": {
+						"navigationBarTitleText": "博客",
+						"navigationStyle": "custom",
+						"enablePullDownRefresh": true
+					}
+				},
+				{
+					"path": "sign-in/sign-in",
+					"style": {
+						"navigationBarTitleText": "签到",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "sign-in/consumption-record",
+					"style": {
+						"navigationBarTitleText": "消费记录",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "score/score",
+					"style": {
+						"navigationBarTitleText": "M币",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				},
+				{
+					"path": "play-fun/play-fun",
+					"style": {
+						"navigationBarTitleText": "玩趣",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				},
+
+				{
+					"path": "webview/webview",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": ""
+					}
+
+				},
+				{
+					"path": "search/search",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "",
+						"navigationStyle": "custom"
+					}
+
+				},
+				{
+					"path": "weather/weather",
+					"style": {
+						"enablePullDownRefresh": false,
+						"navigationBarTitleText": "",
+						"navigationStyle": "custom"
+					}
+
+				}
+
+				, {
+					"path": "tools/tools",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				}, {
+					"path": "tools/relationship",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				},
+				{
+					"path": "tools/create-post",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				},
+				{
+					"path": "tools/picture-production",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				},
+
+				{
+					"path": "tools/age-calculator",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				}, {
+					"path": "tools/random-order",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				}, {
+					"path": "wallpaper/wallpaper",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom"
+					}
+
+				},
+				{
+					"path": "wallpaper/avatar",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				},
+				{
+					"path": "wallpaper/hiapk",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				},
+				{
+					"path": "wallpaper/detail",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				}
+			]
+		},
+		{
+			"root": "subClassifyPackages",
+			"pages": [{
+				"path": "inform/inform",
+				"style": {
+					"navigationBarTitleText": "",
+					"enablePullDownRefresh": true,
+					"navigationStyle": "custom"
+				}
+			}, {
+				"path": "inform/chat",
+				"style": {
+					"navigationBarTitleText": "",
+					"enablePullDownRefresh": true,
+					"navigationStyle": "custom"
+				}
+			}, {
+				"path": "details/details",
+				"style": {
+					"navigationBarTitleText": "",
+					"enablePullDownRefresh": true,
+					"navigationStyle": "custom"
+				}
+
+			}]
+		},
+		{
+			"root": "subBlogPackages",
+			"pages": [{
+				"path": "blog-detail/blog-detail",
+				"style": {
+					"navigationBarTitleText": "",
+					"enablePullDownRefresh": false,
+					"navigationStyle": "custom"
+				}
+
+			}, {
+				"path": "subject/subject",
+				"style": {
+					"navigationBarTitleText": "",
+					"enablePullDownRefresh": false,
+					"navigationStyle": "custom"
+				}
+
+			}]
+		},
+		{
+			"root": "subMinePackages",
+			"pages": [{
+					"path": "login/login",
+					"style": {
+						"navigationBarTitleText": "",
+						"navigationStyle": "custom"
+					}
+				}, {
+					"path": "user-info/user-info",
+					"style": {
+						"navigationBarTitleText": "个人信息",
+						"enablePullDownRefresh": true,
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "user-info/attention-user-list",
+					"style": {
+						"navigationBarTitleText": "个人信息",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "browsing-history/browsing-history",
+					"style": {
+						"navigationBarTitleText": "浏览历史",
+						"navigationStyle": "custom"
+					}
+				}, {
+					"path": "like/like",
+					"style": {
+						"navigationBarTitleText": "我的点赞",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "collect/collect",
+					"style": {
+						"navigationBarTitleText": "我的收藏",
+						"navigationStyle": "custom"
+					}
+				},
+				{
+					"path": "setting/setting",
+					"style": {
+						"navigationBarTitleText": "设置",
+						"navigationStyle": "custom"
+					}
+				}, {
+					"path": "contribute/contribute",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				}, {
+					"path": "author/author",
+					"style": {
+						"navigationBarTitleText": "",
+						"enablePullDownRefresh": false,
+						"navigationStyle": "custom"
+					}
+
+				}
+			]
+		}
+	],
+	"globalStyle": {
+		"mp-alipay": {
+			"allowsBounceVertical": "NO"
+		},
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"backgroundColor": "#FFFFFF"
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#E968A8",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tabbar/index.png",
+				"selectedIconPath": "static/tabbar/index_a.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/classify/classify",
+				"iconPath": "static/tabbar/resource.png",
+				"selectedIconPath": "static/tabbar/resource_a.png",
+				"text": "专栏"
+			},
+			// {
+			// 	"pagePath": "pages/blog/blog",
+			// 	"iconPath": "static/tabbar/add.png",
+			// 	"selectedIconPath": "static/tabbar/add.png",
+			// 	"text": ""
+			// },
+			{
+				"pagePath": "pages/message/message",
+				"iconPath": "static/tabbar/message.png",
+				"selectedIconPath": "static/tabbar/message_a.png",
+				"text": "消息"
+			},
+			{
+				"pagePath": "pages/mine/mine",
+				"iconPath": "static/tabbar/mine.png",
+				"selectedIconPath": "static/tabbar/mine_a.png",
+				"text": "我的"
+			}
+		]
+	}
+}

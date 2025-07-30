@@ -1,0 +1,421 @@
+@charset "UTF-8";
+/* 引入相应的样式 */
+.round.data-v-25c4aaf2 {
+	border-radius: 5000rpx;
+}
+.radius.data-v-25c4aaf2 {
+	border-radius: 6rpx;
+}
+.bg-red.data-v-25c4aaf2 {
+	background-color: #e54d42;
+	color: #ffffff;
+}
+.bg-orange.data-v-25c4aaf2 {
+	background-color: #f37b1d;
+	color: #ffffff;
+}
+.bg-yellow.data-v-25c4aaf2 {
+	background-color: #fbbd08;
+	color: #333333;
+}
+.bg-olive.data-v-25c4aaf2 {
+	background-color: #8dc63f;
+	color: #ffffff;
+}
+.bg-green.data-v-25c4aaf2 {
+	background-color: #39b54a;
+	color: #ffffff;
+}
+.bg-cyan.data-v-25c4aaf2 {
+	background-color: #1cbbb4;
+	color: #ffffff;
+}
+.bg-blue.data-v-25c4aaf2 {
+	background-color: #0081ff;
+	color: #ffffff;
+}
+.bg-grey.data-v-25c4aaf2 {
+	background-color: #8799a3;
+	color: #ffffff;
+}
+.bg-gray.data-v-25c4aaf2 {
+	background-color: #f0f0f0;
+	color: #333333;
+}
+.bg-black.data-v-25c4aaf2 {
+	background-color: #333333;
+	color: #ffffff;
+}
+.bg-white.data-v-25c4aaf2 {
+	background-color: #ffffff;
+	color: #666666;
+}
+.text-cyan.data-v-25c4aaf2,
+.line-cyan.data-v-25c4aaf2,
+.lines-cyan.data-v-25c4aaf2 {
+	color: #E968A8;
+}
+.text-blue.data-v-25c4aaf2,
+.line-blue.data-v-25c4aaf2,
+.lines-blue.data-v-25c4aaf2 {
+	color: #0081ff;
+}
+/* ==================
+	          操作条
+	 ==================== */
+.cu-bar.data-v-25c4aaf2 {
+	display: flex;
+	position: relative;
+	align-items: center;
+	min-height: 100rpx;
+	justify-content: space-between;
+}
+.cu-bar .action.data-v-25c4aaf2 {
+	display: flex;
+	align-items: center;
+	height: 100%;
+	justify-content: center;
+	max-width: 100%;
+}
+.cu-bar .action.border-title.data-v-25c4aaf2 {
+	position: relative;
+	top: -10rpx;
+}
+.cu-bar .action.border-title text[class*="bg-"].data-v-25c4aaf2:last-child {
+	position: absolute;
+	bottom: -0.5rem;
+	min-width: 2rem;
+	height: 6rpx;
+	left: 0;
+}
+.cu-bar .action.sub-title.data-v-25c4aaf2 {
+	position: relative;
+	top: -0.2rem;
+}
+.cu-bar .action.sub-title text.data-v-25c4aaf2 {
+	position: relative;
+	z-index: 1;
+}
+.cu-bar .action.sub-title text[class*="bg-"].data-v-25c4aaf2:last-child {
+	position: absolute;
+	display: inline-block;
+	bottom: -0.2rem;
+	border-radius: 6rpx;
+	width: 100%;
+	height: 0.6rem;
+	left: 0.6rem;
+	opacity: 0.3;
+	z-index: 0;
+}
+.cu-bar .action.sub-title text[class*="text-"].data-v-25c4aaf2:last-child {
+	position: absolute;
+	display: inline-block;
+	bottom: -0.7rem;
+	left: 0.5rem;
+	opacity: 0.2;
+	z-index: 0;
+	text-align: right;
+	font-weight: 900;
+	font-size: 36rpx;
+}
+.cu-bar.justify-center .action.border-title text.data-v-25c4aaf2:last-child,
+.cu-bar.justify-center .action.sub-title text.data-v-25c4aaf2:last-child {
+	left: 0;
+	right: 0;
+	margin: auto;
+	text-align: center;
+}
+.cu-bar .action.data-v-25c4aaf2:first-child {
+	margin-left: 30rpx;
+	font-size: 30rpx;
+}
+.cu-bar .action text.text-cut.data-v-25c4aaf2 {
+	text-align: left;
+	width: 100%;
+}
+.cu-bar .cu-avatar.data-v-25c4aaf2:first-child {
+	margin-left: 20rpx;
+}
+.cu-bar .action:first-child>text[class*="cuIcon-"].data-v-25c4aaf2 {
+	margin-left: -0.3em;
+	margin-right: 0.3em;
+}
+.cu-bar .action.data-v-25c4aaf2:last-child {
+	margin-right: 30rpx;
+}
+.cu-bar .action>text[class*="cuIcon-"].data-v-25c4aaf2,
+.cu-bar .action>view[class*="cuIcon-"].data-v-25c4aaf2 {
+	font-size: 36rpx;
+}
+.cu-bar .action>text[class*="cuIcon-"]+text[class*="cuIcon-"].data-v-25c4aaf2 {
+	margin-left: 0.5em;
+}
+.cu-bar .content.data-v-25c4aaf2 {
+	position: absolute;
+	text-align: center;
+	width: calc(100% - 340rpx);
+	left: 0;
+	right: 0;
+	bottom: 0;
+	top: 0;
+	margin: auto;
+	height: 60rpx;
+	font-size: 32rpx;
+	line-height: 60rpx;
+	cursor: none;
+	pointer-events: none;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	overflow: hidden;
+}
+.cu-bar.ios .content.data-v-25c4aaf2 {
+	bottom: 7px;
+	height: 30px;
+	font-size: 32rpx;
+	line-height: 30px;
+}
+.cu-bar.btn-group.data-v-25c4aaf2 {
+	justify-content: space-around;
+}
+.cu-bar.btn-group button.data-v-25c4aaf2 {
+	padding: 20rpx 32rpx;
+}
+.cu-bar.btn-group button.data-v-25c4aaf2 {
+	flex: 1;
+	margin: 0 20rpx;
+	max-width: 50%;
+	background-color: #fff !important;
+}
+.cu-bar .search-form.data-v-25c4aaf2 {
+	background-color: #f5f5f5;
+	line-height: 64rpx;
+	height: 64rpx;
+	font-size: 24rpx;
+	color: #333333;
+	flex: 1;
+	display: flex;
+	align-items: center;
+	margin: 0 30rpx;
+}
+.cu-bar .search-form+.action.data-v-25c4aaf2 {
+	margin-right: 30rpx;
+}
+.cu-bar .search-form input.data-v-25c4aaf2 {
+	flex: 1;
+	padding-right: 30rpx;
+	height: 64rpx;
+	line-height: 64rpx;
+	font-size: 26rpx;
+	background-color: transparent;
+}
+.cu-bar .search-form [class*="cuIcon-"].data-v-25c4aaf2 {
+	margin: 0 0.5em 0 0.8em;
+}
+.cu-bar .search-form [class*="cuIcon-"].data-v-25c4aaf2::before {
+	top: 0rpx;
+}
+.cu-bar.fixed.data-v-25c4aaf2,
+.nav.fixed.data-v-25c4aaf2 {
+	position: fixed;
+	width: 100%;
+	top: 0;
+	z-index: 1024;
+	/* box-shadow: 0 1upx 6upx rgba(0, 0, 0, 0.1); */
+}
+.cu-bar.foot.data-v-25c4aaf2 {
+	position: fixed;
+	width: 100%;
+	bottom: 0;
+	z-index: 1024;
+	box-shadow: 0 -1rpx 6rpx rgba(0, 0, 0, 0.1);
+}
+.cu-bar.tabbar.data-v-25c4aaf2 {
+	padding: 0;
+	height: calc(100rpx + env(safe-area-inset-bottom) / 2);
+	padding-bottom: calc(env(safe-area-inset-bottom) / 2);
+}
+.cu-tabbar-height.data-v-25c4aaf2 {
+	min-height: 100rpx;
+	height: calc(100rpx + env(safe-area-inset-bottom) / 2);
+}
+.cu-bar.tabbar.shadow.data-v-25c4aaf2 {
+	box-shadow: 0 -1rpx 6rpx rgba(0, 0, 0, 0.1);
+}
+.cu-bar.tabbar .action.data-v-25c4aaf2 {
+	font-size: 22rpx;
+	position: relative;
+	flex: 1;
+	text-align: center;
+	padding: 0;
+	display: block;
+	height: auto;
+	line-height: 1;
+	margin: 0;
+	background-color: inherit;
+	overflow: initial;
+}
+.cu-bar.tabbar.shop .action.data-v-25c4aaf2 {
+	width: 140rpx;
+	flex: initial;
+}
+.cu-bar.tabbar .action.add-action.data-v-25c4aaf2 {
+	position: relative;
+	z-index: 2;
+	padding-top: 30rpx;
+}
+.cu-bar.tabbar .action.add-action [class*="cuIcon-"].data-v-25c4aaf2 {
+	position: absolute;
+	/* width: 70upx; */
+	z-index: 2;
+	height: 70rpx;
+	border-radius: 50%;
+	line-height: 70rpx;
+	font-size: 50rpx;
+	top: -35rpx;
+	left: 0;
+	right: 0;
+	margin: auto;
+	padding: 0;
+}
+/* .cu-bar.tabbar .action.add-action::after {
+	content: "";
+	position: absolute;
+	width: 100upx;
+	height: 100upx;
+	top: -50upx;
+	left: 0;
+	right: 0;
+	margin: auto;
+	box-shadow: 0 -3upx 8upx rgba(0, 0, 0, 0.08);
+	border-radius: 50upx;
+	background-color: inherit;
+	z-index: 0;
+} */
+/* .cu-bar.tabbar .action.add-action::before {
+	content: "";
+	position: absolute;
+	width: 100upx;
+	height: 30upx;
+	bottom: 30upx;
+	left: 0;
+	right: 0;
+	margin: auto;
+	background-color: inherit;
+	z-index: 1;
+} */
+.cu-bar.tabbar .btn-group.data-v-25c4aaf2 {
+	flex: 1;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	padding: 0 10rpx;
+}
+/* .cu-bar.tabbar button.action::after {
+	border: 0;
+}
+ */
+.cu-bar.tabbar .action [class*="cuIcon-"].data-v-25c4aaf2 {
+	width: 100rpx;
+	position: relative;
+	display: block;
+	height: auto;
+	margin: 0 auto 10rpx;
+	text-align: center;
+	font-size: 40rpx;
+}
+.cu-bar.tabbar .action .cuIcon-cu-image.data-v-25c4aaf2 {
+	margin: 0 auto;
+}
+.cu-bar.tabbar .action .cuIcon-cu-image image.data-v-25c4aaf2 {
+	width: 40rpx;
+	height: 40rpx;
+	display: inline-block;
+}
+.cu-bar.tabbar .action .center image.data-v-25c4aaf2 {
+	width: 80rpx;
+	height: 80rpx;
+	display: inline-block;
+}
+.cu-bar.tabbar .submit.data-v-25c4aaf2 {
+	align-items: center;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	position: relative;
+	flex: 2;
+	align-self: stretch;
+}
+.cu-bar.tabbar .submit.data-v-25c4aaf2:last-child {
+	flex: 2.6;
+}
+.cu-bar.tabbar .submit+.submit.data-v-25c4aaf2 {
+	flex: 2;
+}
+.cu-bar.tabbar.border .action.data-v-25c4aaf2::before {
+	content: " ";
+	width: 200%;
+	height: 200%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	-webkit-transform: scale(0.5);
+	        transform: scale(0.5);
+	-webkit-transform-origin: 0 0;
+	        transform-origin: 0 0;
+	border-right: 1rpx solid rgba(0, 0, 0, 0.1);
+	z-index: 3;
+}
+.cu-bar.tabbar.border .action.data-v-25c4aaf2:last-child:before {
+	display: none;
+}
+.cu-bar.input.data-v-25c4aaf2 {
+	padding-right: 20rpx;
+	background-color: #ffffff;
+}
+.cu-bar.input input.data-v-25c4aaf2 {
+	overflow: initial;
+	line-height: 64rpx;
+	height: 64rpx;
+	min-height: 64rpx;
+	flex: 1;
+	font-size: 30rpx;
+	/* margin: 0 20upx; */
+}
+.cu-bar.input .action.data-v-25c4aaf2 {
+	margin-left: 20rpx;
+}
+.cu-bar.input .action [class*="cuIcon-"].data-v-25c4aaf2 {
+	font-size: 48rpx;
+}
+.cu-bar.input input+.action.data-v-25c4aaf2 {
+	margin-right: 20rpx;
+	margin-left: 0rpx;
+}
+.cu-bar.input .action:first-child [class*="cuIcon-"].data-v-25c4aaf2 {
+	margin-left: 0rpx;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */

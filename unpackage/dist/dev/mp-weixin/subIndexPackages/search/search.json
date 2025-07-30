@@ -1,0 +1,13 @@
+{
+  "enablePullDownRefresh": false,
+  "navigationBarTitleText": "",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-sticky": "/node-modules/uview-ui/components/u-sticky/u-sticky",
+    "u-tabs": "/node-modules/uview-ui/components/u-tabs/u-tabs",
+    "u-search": "/node-modules/uview-ui/components/u-search/u-search",
+    "u-gap": "/node-modules/uview-ui/components/u-gap/u-gap",
+    "u-icon": "/node-modules/uview-ui/components/u-icon/u-icon",
+    "f-navbar": "/components/module/f-navbar/f-navbar"
+  }
+}

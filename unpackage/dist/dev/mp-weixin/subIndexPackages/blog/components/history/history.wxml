@@ -1,0 +1,1 @@
+<view class="sixty-seconds-content data-v-d6d897aa"><view class="list data-v-d6d897aa"><block wx:for="{{data}}" wx:for-item="v" wx:for-index="i" wx:key="i"><view class="item data-v-d6d897aa" style="{{'animation:'+('show  '+((i+1)*0.2+.2)+'s')+';'}}"><text class="data-v-d6d897aa">{{i+1+"."}}</text>{{''+v+''}}</view></block></view></view>

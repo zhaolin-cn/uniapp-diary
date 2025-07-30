@@ -1,0 +1,10 @@
+{
+  "enablePullDownRefresh": false,
+  "navigationBarTitleText": "",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u--image": "/node-modules/uview-ui/components/u--image/u--image",
+    "f-navbar": "/components/module/f-navbar/f-navbar",
+    "sy-swiper": "/components/module/sy-swiper/sy-swiper"
+  }
+}

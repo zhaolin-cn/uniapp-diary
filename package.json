@@ -1,0 +1,24 @@
+{
+  "name": "SY-MINIPROGRAM",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "moment": "^2.29.4",
+    "uview-ui": "^2.0.31"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sy0415/SY-MINIPROGRAM.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sy0415/SY-MINIPROGRAM/issues"
+  },
+  "homepage": "https://github.com/sy0415/SY-MINIPROGRAM#readme"
+}

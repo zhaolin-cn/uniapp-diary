@@ -1,0 +1,1 @@
+<view style="{{'-webkit-filter:'+(GrayColor)+';'}}"><f-navbar vue-id="7ac9e6a0-1" title="消息" fontColor="#262626" bgColor="#fff" navbarType="4" bind:__l="__l"></f-navbar><view class="p30"><u-empty vue-id="7ac9e6a0-2" text="暂无消息" marginTop="50%" mode="message" icon="http://cdn.uviewui.com/uview/empty/message.png" bind:__l="__l"></u-empty></view></view>

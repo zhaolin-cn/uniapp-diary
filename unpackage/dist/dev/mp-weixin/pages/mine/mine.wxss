@@ -1,0 +1,154 @@
+@charset "UTF-8";
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.headBox.data-v-dcbcfe34 {
+  padding-top: 128rpx;
+  background-size: cover;
+  border-radius: 50%/0 0 5% 5%;
+  overflow: hidden;
+}
+.headBox .avatar.data-v-dcbcfe34 {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #fff;
+}
+.headBox .nickName .btn.data-v-dcbcfe34 {
+  font-size: 22rpx;
+  font-weight: normal;
+  color: #666;
+  background: #fff;
+  border-radius: 5rpx;
+  height: 45rpx;
+  line-height: 45rpx;
+  padding: 0 10rpx;
+  position: relative;
+}
+.headBox .nickName .btn .itemButton.data-v-dcbcfe34 {
+  border-radius: 0;
+  text-align: left;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.headBox .nickName .name.data-v-dcbcfe34 {
+  color: #262626;
+  font-weight: bold;
+  font-size: 40rpx;
+}
+.headBox .nickName .placardLv.data-v-dcbcfe34 {
+  margin-top: -14rpx;
+}
+.headBox .nickName .placardLv image.data-v-dcbcfe34 {
+  height: 40rpx;
+}
+.headBox .detail.data-v-dcbcfe34 {
+  color: #7A7E83;
+  font-size: 24rpx;
+  padding-top: 6rpx;
+}
+.headBox .vipBox.data-v-dcbcfe34 {
+  padding: 0 24rpx;
+}
+.headBox .vipBox .card.data-v-dcbcfe34 {
+  background-image: linear-gradient(to right, #ffdded, #ffdded);
+  padding: 16rpx 32rpx 24rpx 32rpx;
+  border-top-left-radius: 30rpx;
+  border-top-right-radius: 30rpx;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.headBox .vipBox .card .left.data-v-dcbcfe34 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.headBox .vipBox .card .left .title.data-v-dcbcfe34 {
+  font-size: 40rpx;
+  font-weight: bold;
+  font-style: italic;
+  color: #E968A8;
+}
+.headBox .vipBox .card .left .tips.data-v-dcbcfe34 {
+  font-size: 24rpx;
+  color: #E968A8;
+  margin-left: 20rpx;
+}
+.headBox .vipBox .card .right .button.data-v-dcbcfe34 {
+  padding: 8rpx 16rpx;
+  color: 212849;
+  border: 2rpx solid #E968A8;
+  border-radius: 6rpx;
+  color: #E968A8;
+  font-size: 22rpx;
+}
+.main.data-v-dcbcfe34 {
+  padding: 0 24rpx;
+}
+.itemBox_.data-v-dcbcfe34 {
+  background: #fff;
+}
+.itemBox.data-v-dcbcfe34,
+.itemBox_.data-v-dcbcfe34 {
+  padding: 0 24rpx;
+  overflow: hidden;
+  margin-top: 24rpx;
+}
+.itemBox .titleBox.data-v-dcbcfe34,
+.itemBox_ .titleBox.data-v-dcbcfe34 {
+  padding: 32rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+.itemBox .titleBox .title.data-v-dcbcfe34,
+.itemBox_ .titleBox .title.data-v-dcbcfe34 {
+  font-size: 28rpx;
+}
+.itemBox .titleBox .word.data-v-dcbcfe34,
+.itemBox_ .titleBox .word.data-v-dcbcfe34 {
+  font-size: 24rpx;
+  color: #7A7E83;
+}
+.itemBox .grid-text.data-v-dcbcfe34,
+.itemBox_ .grid-text.data-v-dcbcfe34 {
+  font-size: 24rpx;
+  color: #7A7E83;
+  padding-top: 10rpx;
+}
+.images.data-v-dcbcfe34 {
+  width: 275px;
+  height: 120px;
+  margin: 0 auto;
+}
+.images image.data-v-dcbcfe34 {
+  width: 275px;
+  height: 120px;
+}

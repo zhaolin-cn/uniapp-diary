@@ -1,0 +1,20 @@
+{
+  "navigationBarTitleText": "博客",
+  "navigationStyle": "custom",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "u-sticky": "/node-modules/uview-ui/components/u-sticky/u-sticky",
+    "u-tabs": "/node-modules/uview-ui/components/u-tabs/u-tabs",
+    "u-notice-bar": "/node-modules/uview-ui/components/u-notice-bar/u-notice-bar",
+    "u-swiper": "/node-modules/uview-ui/components/u-swiper/u-swiper",
+    "u-icon": "/node-modules/uview-ui/components/u-icon/u-icon",
+    "u-empty": "/node-modules/uview-ui/components/u-empty/u-empty",
+    "u-button": "/node-modules/uview-ui/components/u-button/u-button",
+    "f-navbar": "/components/module/f-navbar/f-navbar",
+    "modal": "/components/module/modal/modal",
+    "sixty-seconds": "/subIndexPackages/blog/components/sixty-seconds/sixty-seconds",
+    "history": "/subIndexPackages/blog/components/history/history",
+    "custom-waterfalls-flow": "/subIndexPackages/blog/components/custom-waterfalls-flow/custom-waterfalls-flow",
+    "uni-load-more": "/subIndexPackages/blog/components/uni-load-more/uni-load-more"
+  }
+}

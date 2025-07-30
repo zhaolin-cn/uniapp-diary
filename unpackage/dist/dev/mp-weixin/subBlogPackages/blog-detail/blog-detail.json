@@ -1,0 +1,17 @@
+{
+  "navigationBarTitleText": "",
+  "enablePullDownRefresh": false,
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-icon": "/node-modules/uview-ui/components/u-icon/u-icon",
+    "u-line": "/node-modules/uview-ui/components/u-line/u-line",
+    "u-gap": "/node-modules/uview-ui/components/u-gap/u-gap",
+    "u-button": "/node-modules/uview-ui/components/u-button/u-button",
+    "u-empty": "/node-modules/uview-ui/components/u-empty/u-empty",
+    "u-back-top": "/node-modules/uview-ui/components/u-back-top/u-back-top",
+    "f-navbar": "/components/module/f-navbar/f-navbar",
+    "mp-html": "/subBlogPackages/components/mp-html/dist/uni-app/components/mp-html/mp-html",
+    "modal": "/components/module/modal/modal",
+    "comment-input": "/components/module/comment-input/comment-input"
+  }
+}

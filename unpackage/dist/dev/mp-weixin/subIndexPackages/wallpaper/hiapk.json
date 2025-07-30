@@ -1,0 +1,12 @@
+{
+  "navigationBarTitleText": "",
+  "enablePullDownRefresh": false,
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-sticky": "/node-modules/uview-ui/components/u-sticky/u-sticky",
+    "u-tabs": "/node-modules/uview-ui/components/u-tabs/u-tabs",
+    "f-navbar": "/components/module/f-navbar/f-navbar",
+    "custom-waterfalls-flow": "/components/module/custom-waterfalls-flow/custom-waterfalls-flow",
+    "uni-load-more": "/components/module/uni-load-more/uni-load-more"
+  }
+}

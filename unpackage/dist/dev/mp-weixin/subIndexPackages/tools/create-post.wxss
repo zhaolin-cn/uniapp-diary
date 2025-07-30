@@ -1,0 +1,17 @@
+
+textarea.data-v-d69ac0ca {
+	width: 100%;
+	font-family: 'Aa';
+}
+.cu-form-group.data-v-d69ac0ca {
+	margin: 20rpx;
+	padding: 20rpx;
+	/* border: 2upx solid #262626; */
+	background: #fff;
+	box-sizing: border-box;
+}
+.title.data-v-d69ac0ca {
+	font-size: 28rpx;
+	font-weight: 600;
+}
+

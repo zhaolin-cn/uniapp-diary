@@ -1,0 +1,304 @@
+// nvue不能用标签命名样式，不能放在微信组件中，否则微信开发工具会报警告，无法使用标签名当做选择器
+/* #ifndef APP-NVUE */
+view,
+page,
+text,
+button,
+image,
+textarea,
+scroll-view,input {
+	box-sizing: border-box;
+}
+image {
+	display: block;
+}
+button {
+	margin: 0;
+	padding: 0;
+	border-radius: 3px;
+	background-color: #FFFF;
+}
+button::after {
+	border: none;
+}
+/* #endif */
+/* #ifdef MP-ALIPAY */
+input{
+    background: transparent;
+}
+button{
+    border:none;
+}
+.radius50{
+	border-radius: 50%;
+}
+.radius-10{
+	border-radius: 10upx;
+}
+/* #endif */
+.u-flex{
+    /* #ifndef APP-NVUE */
+    display: flex;
+    /* #endif */
+    flex-direction: row;
+    align-items: center;
+}
+.u-flex-m {
+    -webkit-box-flex: 1;
+    -webkit-flex: 1;
+    flex: 1;
+    overflow: hidden
+}
+
+.scroll-view_H {
+    white-space: nowrap;
+}
+.modal-header{
+	border-radius: 50%;
+}
+.u-flex-n-center{
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+	flex-direction: row;
+}
+// 定义flex等分
+@for $i from 0 through 12 {
+	.u-flex-#{$i} {
+		flex: $i;
+	}
+}
+
+// 定义内外边距，历遍1-80
+@for $i from 0 through 80 {
+    // 定义字体大小
+    .u-f-s-#{$i} {
+    	font-size: $i + rpx!important;
+    }
+	// 只要双数和能被5除尽的数
+	@if $i % 2 == 0 or $i % 5 == 0 {
+		// 得出：u-margin-30或者u-m-30
+		.u-margin-#{$i}, .u-m-#{$i} {
+			margin: $i + rpx!important;
+		}
+		
+		// 得出：u-padding-30或者u-p-30
+		.u-padding-#{$i}, .u-p-#{$i} {
+			padding: $i + rpx!important;
+		}
+		
+		@each $short, $long in l left, t top, r right, b bottom {
+			// 缩写版，结果如： u-m-l-30
+			// 定义外边距
+			.u-m-#{$short}-#{$i} {
+				margin-#{$long}: $i + rpx!important;
+			}
+			
+			// 定义内边距
+			.u-p-#{$short}-#{$i} {
+				padding-#{$long}: $i + rpx!important;
+			}
+			
+			// 完整版，结果如：u-margin-left-30
+			// 定义外边距
+			.u-margin-#{$long}-#{$i} {
+				margin-#{$long}: $i + rpx!important;
+			}
+			
+			// 定义内边距
+			.u-padding-#{$long}-#{$i} {
+				padding-#{$long}: $i + rpx!important;
+			}
+		}
+	}
+}
+@keyframes show {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+		.list-scroll {
+			margin: 0 auto;
+			padding: 20upx 0;
+			// display: flex;
+			// justify-content: space-between;
+			white-space: nowrap;
+			overflow-y: auto;
+
+			&::-webkit-scrollbar {
+				background: none;
+				background-color: #000;
+			}
+
+			.item {
+				position: relative;
+				display: inline-block;
+				width: 25vw;
+				height: 38vw;
+				padding: 4upx;
+				padding: 20upx;
+				margin-bottom: 14upx;
+				box-sizing: border-box;
+				margin-right: 20upx;
+				box-shadow: 0 2upx 10upx rgba(212, 212, 212, 0.8);
+				overflow: hidden;
+
+				.cover {
+					position: absolute;
+					left: 0;
+					top: 0;
+					width: 100%;
+					height: 38vw;
+					background-repeat: no-repeat;
+					background-size: 100% 100%;
+
+					.info {
+						position: absolute;
+						bottom: 0;
+						// height: 14vw;
+						width: 100%;
+						left: 0;
+						background-color: hsla(0, 0%, 100%, 0.9);
+						padding: 0 10upx 10upx;
+
+						.title {
+							font-size: 22upx;
+							margin: 8upx 0;
+						}
+
+						.tags {
+							font-size: 22upx;
+
+							text {
+								padding: 0 4upx;
+								background: #262626;
+								color: #fff;
+
+								&:nth-child(2) {
+									margin: 0 4upx;
+								}
+							}
+						}
+					}
+				}
+
+				&:last-child {
+					margin-right: 0 !important;
+				}
+			}
+		}
+
+	.hot-subject {
+			.title-more {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				height: 60upx;
+				margin-top: 20upx;
+
+				.title {
+					font-size: 28rpx;
+					color: #262626;
+				}
+
+				.more {
+					color: #606266;
+				}
+			}
+
+			.hot-subject-list {
+				display: grid;
+				grid-template-columns: repeat(2, 1fr);
+				grid-gap: 10px;
+
+				&_item {
+					// flex: 1;
+					width: 100%;
+					height: 28vw;
+border-radius: 10upx;
+overflow: hidden;
+					// background-size: 100% 100%;
+					// background-repeat: no-repeat;
+					// background: #262626;
+					image {
+						width: 100%;
+						height: 100%;
+						// background-size: cover;
+					}
+				}
+			}
+
+
+		}
+
+		.all-content {
+			height: 60upx;
+			margin-top: 30upx;
+			line-height: 60upx;
+
+			.title {
+				font-size: 28rpx;
+				color: #262626;
+			}
+		}
+	/**金刚区**/
+	.cate_content {
+		margin: 20upx 0 40upx 0;
+
+
+		&_list {
+			display: grid;
+			grid-template-columns: repeat(5, 1fr);
+			grid-gap: 10px;
+			background: #fff;
+			padding: 40upx 30upx 30upx 30upx;
+
+			&_item {
+				text-align: center;
+				margin: 0 auto;
+
+
+				&_text {
+					line-height: 36upx;
+					font-size: 24upx;
+				}
+
+
+
+				.image {
+					position: relative;
+					width: 70upx;
+					height: 70upx;
+					margin: 0 auto;
+					image {
+						width: 100%;
+						height: 100%;
+					}
+
+					.icon {
+						position: absolute;
+						right: -40upx;
+						top: -48upx;
+						// background: #E968A8;
+						// border-radius: 10upx 4upx 4upx 0 ;
+						display: inline-block;
+						padding: 4upx 10upx;
+						color: #ffffff;
+						font-size: 16upx;
+						font-weight: 600;
+
+
+						image {
+							width: 100%;
+							height: 100%;
+						}
+					}
+				}
+			}
+		}
+	}

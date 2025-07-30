@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "",
+  "enablePullDownRefresh": false,
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-button": "/node-modules/uview-ui/components/u-button/u-button",
+    "quick-calendar": "/subIndexPackages/components/quick-calendar/calendar",
+    "age-item": "/subIndexPackages/components/ageItem/ageItem",
+    "f-navbar": "/components/module/f-navbar/f-navbar"
+  }
+}

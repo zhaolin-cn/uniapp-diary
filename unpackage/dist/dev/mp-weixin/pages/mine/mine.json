@@ -1,0 +1,15 @@
+{
+  "navigationBarTitleText": "我的",
+  "enablePullDownRefresh": true,
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-icon": "/node-modules/uview-ui/components/u-icon/u-icon",
+    "u-grid": "/node-modules/uview-ui/components/u-grid/u-grid",
+    "u-grid-item": "/node-modules/uview-ui/components/u-grid-item/u-grid-item",
+    "u-count-to": "/node-modules/uview-ui/components/u-count-to/u-count-to",
+    "u-swiper": "/node-modules/uview-ui/components/u-swiper/u-swiper",
+    "u-button": "/node-modules/uview-ui/components/u-button/u-button",
+    "f-navbar": "/components/module/f-navbar/f-navbar",
+    "modal": "/components/module/modal/modal"
+  }
+}

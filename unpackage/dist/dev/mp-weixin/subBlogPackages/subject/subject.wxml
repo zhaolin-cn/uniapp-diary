@@ -1,0 +1,1 @@
+<view style="{{'-webkit-filter:'+(GrayColor)+';'}}"><f-navbar vue-id="0dd0ddbb-1" title="专题" fontColor="#262626" bgColor="#ffffff" bind:__l="__l"></f-navbar><view class="p30"><u-empty vue-id="0dd0ddbb-2" text="暂无专题" marginTop="50%" bind:__l="__l"></u-empty></view></view>

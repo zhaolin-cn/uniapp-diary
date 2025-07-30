@@ -1,0 +1,51 @@
+
+.list-item.data-v-57cd2064 {
+	border: 2rpx solid #fff;
+	padding:10rpx;
+	margin-bottom: 20px;
+}
+.list-item-title.data-v-57cd2064 {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	color: #fff;
+}
+.list-item-age.data-v-57cd2064 {
+	color: #fff;
+	line-height: 40rpx;
+}
+.list-item-all.data-v-57cd2064 {
+	color: #fff;
+}
+.battery.data-v-57cd2064 {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+}
+.battery-left.data-v-57cd2064 {
+	width: 40px;
+	height: 20px;
+	border: 2px solid #fff;
+	background-color: #fff;
+}
+.battery-right.data-v-57cd2064 {
+	width: 3px;
+	height: 10px;
+	background-color: #fff;
+	margin-right: 20rpx;
+	border-top-right-radius: 2px;
+	border-bottom-right-radius: 2px;
+}
+.capacity-wrap.data-v-57cd2064 {
+	width: 100%;
+	height: 100%;
+	background-color: #2C405A;
+}
+.capacity.data-v-57cd2064 {
+	background-color: #fff;
+	width: 90%;
+	height: 100%;
+	border: 2px solid #2C405A;
+}
+

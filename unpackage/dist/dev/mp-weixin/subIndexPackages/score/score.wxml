@@ -1,0 +1,1 @@
+<view style="{{'-webkit-filter:'+(GrayColor)+';'}}"><f-navbar vue-id="1291b9da-1" title="我的M币" fontColor="#262626" bgColor="#ffffff" bind:__l="__l"></f-navbar><view class="p30"><u-empty vue-id="1291b9da-2" text="暂无M币" marginTop="50%" mode="data" icon="http://cdn.uviewui.com/uview/empty/data.png" bind:__l="__l"></u-empty></view></view>

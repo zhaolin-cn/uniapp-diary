@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "博客",
+  "enablePullDownRefresh": true,
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-button": "/node-modules/uview-ui/components/u-button/u-button",
+    "modal": "/components/module/modal/modal"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "navigationBarTitleText": "签到",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-count-to": "/node-modules/uview-ui/components/u-count-to/u-count-to",
+    "u-button": "/node-modules/uview-ui/components/u-button/u-button",
+    "f-navbar": "/components/module/f-navbar/f-navbar",
+    "uni-steps": "/subIndexPackages/components/uni-steps/uni-steps",
+    "modal": "/components/module/modal/modal",
+    "uni-calendar": "/subIndexPackages/components/uni-calendar/uni-calendar"
+  }
+}

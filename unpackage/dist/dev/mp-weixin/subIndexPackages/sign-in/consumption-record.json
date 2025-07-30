@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "消费记录",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-swipe-action": "/node-modules/uview-ui/components/u-swipe-action/u-swipe-action",
+    "u-swipe-action-item": "/node-modules/uview-ui/components/u-swipe-action-item/u-swipe-action-item",
+    "u-empty": "/node-modules/uview-ui/components/u-empty/u-empty",
+    "f-navbar": "/components/module/f-navbar/f-navbar"
+  }
+}

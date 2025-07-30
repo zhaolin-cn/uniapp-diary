@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "个人信息",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-sticky": "/node-modules/uview-ui/components/u-sticky/u-sticky",
+    "u-tabs": "/node-modules/uview-ui/components/u-tabs/u-tabs",
+    "u-line": "/node-modules/uview-ui/components/u-line/u-line",
+    "u-empty": "/node-modules/uview-ui/components/u-empty/u-empty",
+    "f-navbar": "/components/module/f-navbar/f-navbar"
+  }
+}
